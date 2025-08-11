@@ -1,6 +1,8 @@
 # 🧩 how to create a functional Add-on for UltraDUCO ?
+
 > [!NOTE]
 > **UltraDUCO** comes with an Add-on preinstalled located at the `UltraDUCO/Addons` which is called `liteminer.py`, You can use it as an example to create you own plugin !
+
 1. As we said on the previous [page](https://github.com/DJOPRO-YT/UltraDUCO/wiki/How-UltraDUCO-Miner-Works-%3F), the Add-ons are just simple python codes located on the `Addons` directory, so we just need to create a new python file with any name you want !
 2. We know that [Duino-Coin](https://github.com/revoxhere/duino-coin) Algorithm (which is known as DUCO-S1) uses SHA1 cryptographic hash, so we need to import a library that support SHA1 hashing like `hashlib` that will be used in this example !
 ```python
@@ -10,4 +12,11 @@ import hashlib
 ```python
 import time
 ```
-4. And we have also said in the previous [page](https://github.com/DJOPRO-YT/UltraDUCO/wiki/How-UltraDUCO-Miner-Works-%3F) that every Add-on needs only one function to work which is `Mine()`
+4. And we have also said in the previous [page](https://github.com/DJOPRO-YT/UltraDUCO/wiki/How-UltraDUCO-Miner-Works-%3F) that every Add-on needs only one function to work which is `Mine()` which will receive throught its arguments 3 variables !
+```python
+def Mine(prehashed,beg_re,diff):
+    # prehashed => the hash that will be used for the comparison
+    # beg_re => is the first string that comes on the result before it is hashed
+    # diff => difficulty of the Job
+
+```
