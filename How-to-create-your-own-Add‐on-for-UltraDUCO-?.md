@@ -16,7 +16,7 @@ import time
 ```python
 def Mine(prehashed,beg_re,diff):
     # prehashed => the hash that will be used for the comparison
-    # beg_re => is the first string that comes on the result before it is hashed
+    # beg_re => is the first string that comes on the full string before it is hashed
     # diff => difficulty of the Job
 
 ```
