@@ -20,3 +20,6 @@ def Mine(prehashed,beg_re,diff):
     # diff => difficulty of the Job
 
 ```
+5. Now , we need to do a code to find the result (which is the nonce), but first, we need to know how DUCOS1 Algorithm works.
+- **DUCOS1** is the Algorithm used to find the nonce for each Requested Job, and here is a diagram on how it works !
+<img width="1050" height="500" alt="image" src="https://github.com/user-attachments/assets/589ed066-932d-4af3-aece-ce1a8219f6d5" />
